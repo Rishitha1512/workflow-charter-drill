@@ -1,6 +1,8 @@
-# This is the CODEOWNERS file.
-# It defines who is responsible for different parts of the codebase.
+# Backend logic requires experienced reviewers to ensure correctness
+/src/backend/ @backend-dev
 
-* @kalviumcommunity/devops-instructors
-/src/payments.js @kalviumcommunity/fintech-team
-/src/auth.js @kalviumcommunity/security-team
+# Frontend changes affect UI/UX and require frontend team review
+/src/frontend/ @frontend-dev
+
+# CI/CD and workflow files are sensitive and must be reviewed by DevOps
+/.github/ @devops-team
