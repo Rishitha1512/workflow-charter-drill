@@ -1,5 +1,20 @@
 # Pull Request Template
 
+## What Changed
+Describe what changes you made in this PR.
+
+## Why This Change
+Explain the reason for making this change.
+
+## How It Was Tested
+Describe how you tested the changes (manual/automated).
+
+## Screenshot or Log Evidence
+Attach screenshots, logs, or output if applicable.
+
+## Risks and Dependencies
+Mention any risks, side effects, or dependencies related to this change.
+
 ## Description
 Please include a summary of the change and which issue is fixed. Include relevant motivation and context.
 
